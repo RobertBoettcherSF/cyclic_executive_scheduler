@@ -4,6 +4,19 @@
 
 A lightweight, time-triggered cyclic executive scheduler implemented in Ada. This scheduler provides deterministic task execution with fixed periods, making it ideal for real-time embedded systems where predictability is crucial.
 
+## Contents
+
+- [Features](#features)
+- [Project Structure](#project-structure)
+- [Quick Start](#quick-start)
+- [Usage](#usage)
+- [Configuration](#configuration)
+- [SPARK Compatibility](#spark-compatibility)
+- [Implementation Details](#implementation-details)
+- [License](#license)
+- [Contributing](#contributing)
+- [Acknowledgments](#acknowledgments)
+
 ## Features
 
 - **Time-triggered scheduling** - Tasks execute at fixed time intervals
